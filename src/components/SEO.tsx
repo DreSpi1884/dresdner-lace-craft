@@ -1,5 +1,6 @@
 import { Helmet } from "react-helmet-async";
 import { SITE } from "@/config/site";
+import { useLang } from "@/i18n/LanguageContext";
 
 interface SEOProps {
   title: string;
@@ -26,12 +27,17 @@ const SEO = ({
   image = DEFAULT_IMAGE,
   noIndex = false,
 }: SEOProps) => {
+  const { lang } = useLang();
   const fullTitle = title.includes(SITE.name)
     ? title
     : `${title} | ${SITE.name}`;
 
-  const canonicalUrl = makeAbsoluteUrl(path);
+  const normalizedPath = path === "/" ? "/" : path.startsWith("/") ? path : `/${path}`;
+  const localeUrl = (locale: "en" | "de" | "fr") =>
+    makeAbsoluteUrl(`/${locale}${normalizedPath === "/" ? "/" : normalizedPath}`);
+  const canonicalUrl = localeUrl(lang);
   const imageUrl = makeAbsoluteUrl(image);
+  const ogLocale = lang === "fr" ? "fr_FR" : lang === "de" ? "de_DE" : "en_US";
 
   return (
     <Helmet>
@@ -41,13 +47,20 @@ const SEO = ({
       {noIndex ? (
         <meta name="robots" content="noindex, nofollow" />
       ) : (
-        <link rel="canonical" href={canonicalUrl} />
+        <>
+          <link rel="canonical" href={canonicalUrl} />
+          <link rel="alternate" hrefLang="en" href={localeUrl("en")} />
+          <link rel="alternate" hrefLang="de" href={localeUrl("de")} />
+          <link rel="alternate" hrefLang="fr" href={localeUrl("fr")} />
+          <link rel="alternate" hrefLang="x-default" href={localeUrl("en")} />
+        </>
       )}
 
       <meta property="og:title" content={fullTitle} />
       <meta property="og:description" content={description} />
       <meta property="og:type" content="website" />
       <meta property="og:url" content={canonicalUrl} />
+      <meta property="og:locale" content={ogLocale} />
       <meta property="og:image" content={imageUrl} />
       <meta property="og:image:alt" content={SITE.name} />
       <meta property="og:site_name" content={SITE.name} />
