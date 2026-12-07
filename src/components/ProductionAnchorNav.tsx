@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { useLocation } from "react-router-dom";
-import { useLang, withLocalePrefix } from "@/i18n/LanguageContext";
+import { useLang } from "@/i18n/LanguageContext";
 import { getAnchorScrollOffset, getAnchorSectionTop } from "@/lib/scrollNav";
 
 const ProductionAnchorNav = () => {
@@ -48,7 +48,7 @@ const ProductionAnchorNav = () => {
     suppressUntilRef.current = Date.now() + 700;
     const offset = getAnchorScrollOffset(id);
     window.scrollTo({ top: top - offset, behavior });
-    window.history.replaceState(null, "", withLocalePrefix(`${location.pathname}#${id}`));
+    window.history.replaceState(null, "", `${location.pathname}#${id}`);
   };
 
   useEffect(() => {
