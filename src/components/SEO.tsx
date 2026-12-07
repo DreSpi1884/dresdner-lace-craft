@@ -34,7 +34,7 @@ const SEO = ({
 
   const normalizedPath = path === "/" ? "/" : path.startsWith("/") ? path : `/${path}`;
   const localeUrl = (locale: "en" | "de" | "fr") =>
-    makeAbsoluteUrl(`/${locale}${normalizedPath === "/" ? "/" : normalizedPath}`);
+    makeAbsoluteUrl(`/${locale}${normalizedPath === "/" ? "" : normalizedPath}`);
   const canonicalUrl = localeUrl(lang);
   const imageUrl = makeAbsoluteUrl(image);
   const ogLocale = lang === "fr" ? "fr_FR" : lang === "de" ? "de_DE" : "en_US";
