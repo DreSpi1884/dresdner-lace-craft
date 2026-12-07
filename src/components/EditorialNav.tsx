@@ -9,7 +9,7 @@ import {
 import { Link, useLocation } from "react-router-dom";
 import { Menu, X, Instagram, Linkedin, ChevronDown } from "lucide-react";
 import { SITE } from "@/config/site";
-import { useLang, withLocalePrefix, type Lang } from "@/i18n/LanguageContext";
+import { useLang, type Lang } from "@/i18n/LanguageContext";
 import logoWhite from "@/assets/dresdner-spitzen-logo-clean.png?url";
 import { getAnchorScrollOffset, getAnchorTargetElement } from "@/lib/scrollNav";
 
@@ -248,7 +248,7 @@ const handleDropdownAnchor = (
   const offset = getAnchorScrollOffset(id);
   const top = target.getBoundingClientRect().top + window.scrollY - offset;
 
-  window.history.replaceState(null, "", withLocalePrefix(`${path}${hash}`));
+  window.history.replaceState(null, "", `${path}${hash}`);
 
   window.scrollTo({
     top,
