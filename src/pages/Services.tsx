@@ -5,7 +5,7 @@ import { ChevronDown, Info } from "lucide-react";
 import EditorialLayout from "@/components/EditorialLayout";
 import SEO from "@/components/SEO";
 import { SITE } from "@/config/site";
-import { useLang } from "@/i18n/LanguageContext";
+import { useLang, withLocalePrefix } from "@/i18n/LanguageContext";
 import ProductionAnchorNav from "@/components/ProductionAnchorNav";
 import { getAnchorScrollOffset } from "@/lib/scrollNav";
 
@@ -302,7 +302,7 @@ const openMobileSection = (id: string) => {
       setMobileOpenId(null);
     });
 
-    window.history.replaceState(null, "", location.pathname);
+    window.history.replaceState(null, "", withLocalePrefix(location.pathname));
     return;
   }
 
@@ -310,7 +310,7 @@ const openMobileSection = (id: string) => {
     setMobileOpenId(id);
   });
 
-  window.history.replaceState(null, "", `#${id}`);
+  window.history.replaceState(null, "", withLocalePrefix(`${location.pathname}#${id}`));
 
   // Zwei Frames warten, bis das Layout final steht (z.B. wenn eine andere
   // Section gleichzeitig zuklappt), dann NUR EINMAL scrollen - kein
