@@ -3,6 +3,7 @@ import {
   Phone,
   ArrowRight,
   FileText,
+  ExternalLink,
 } from "lucide-react";
 import EditorialLayout from "@/components/EditorialLayout";
 import SEO from "@/components/SEO";
@@ -12,6 +13,7 @@ type Apprenticeship = {
   title: string;
   duration: string;
   pdf: string;
+  goTextileUrl: string;
 };
 
 const Jobs = () => {
@@ -25,6 +27,7 @@ const Jobs = () => {
       ),
       duration: t("3 years", "3 Jahre"),
       pdf: "/ausbildung-produktionsmechaniker-textil.pdf",
+      goTextileUrl: "https://go-textile.de/ausbildung/produktionsmechanikerin-textil/",
     },
     {
       title: t(
@@ -33,6 +36,7 @@ const Jobs = () => {
       ),
       duration: t("2 years", "2 Jahre"),
       pdf: "/ausbildung-maschinen-und-anlagenfuehrer-textiltechnik.pdf",
+      goTextileUrl: "https://go-textile.de/ausbildung/maschinen-und-anlagenfuehrerin-textiltechnik/",
     },
   ];
 
@@ -91,16 +95,9 @@ const Jobs = () => {
 
               <div className="grid items-stretch gap-6 md:grid-cols-2">
                 {apprenticeships.map((job) => (
-                  <a
+                  <article
                     key={job.pdf}
-                    href={job.pdf}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="group flex h-full flex-col border border-primary/20 p-8 transition-colors hover:border-primary/50"
-                    aria-label={t(
-                      `Open apprenticeship details: ${job.title} (PDF, opens in a new tab)`,
-                      `Ausbildungsbeschreibung öffnen: ${job.title} (PDF, öffnet in neuem Tab)`
-                    )}
+                    className="flex h-full flex-col border border-primary/20 p-8"
                   >
                     <p className="editorial-label mb-4 text-primary/60">
                       {t("Apprenticeship · 2027", "Ausbildung · 2027")}
@@ -124,18 +121,50 @@ const Jobs = () => {
                       </p>
                     </div>
 
-                    <span className="mt-8 flex items-center justify-between border-t border-primary/15 pt-5 text-primary">
-                      <span className="inline-flex items-center gap-2 editorial-body-sm font-medium">
-                        <FileText size={17} strokeWidth={1.6} />
-                        {t("View job description (PDF)", "Stellenbeschreibung ansehen (PDF)")}
-                      </span>
-                      <ArrowRight
-                        size={18}
-                        strokeWidth={1.5}
-                        className="transition-transform group-hover:translate-x-1"
-                      />
-                    </span>
-                  </a>
+                    <div className="mt-8 space-y-4 border-t border-primary/15 pt-5">
+                      <a
+                        href={job.pdf}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="flex items-center justify-between text-primary transition-opacity hover:opacity-75"
+                        aria-label={t(
+                          `Open apprenticeship details: ${job.title} (PDF, opens in a new tab)`,
+                          `Ausbildungsbeschreibung öffnen: ${job.title} (PDF, öffnet in neuem Tab)`
+                        )}
+                      >
+                        <span className="inline-flex items-center gap-2 editorial-body-sm font-medium">
+                          <FileText size={17} strokeWidth={1.6} />
+                          {t("View job description (PDF)", "Stellenbeschreibung ansehen (PDF)")}
+                        </span>
+                        <ArrowRight
+                          size={18}
+                          strokeWidth={1.5}
+                          className="transition-transform hover:translate-x-1"
+                        />
+                      </a>
+
+                      <a
+                        href={job.goTextileUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex w-full items-center justify-center gap-2 border border-primary bg-transparent px-5 py-3 text-center text-primary editorial-body-sm font-medium transition-colors duration-300 hover:bg-primary hover:text-background"
+                        aria-label={t(
+                          `View the apprenticeship profile on Go Textile for ${job.title} (opens in a new tab)`,
+                          `Ausbildungsberuf auf Go Textile ansehen: ${job.title} (öffnet in neuem Tab)`
+                        )}
+                      >
+                        {t("View apprenticeship profile on Go Textile!", "Ausbildungsberuf auf Go Textile! ansehen")}
+                        <ExternalLink size={16} strokeWidth={1.6} />
+                      </a>
+
+                      <p className="text-xs leading-[1.7] text-muted-foreground">
+                        {t(
+                          "Go Textile! is an external website. We are not responsible for its content.",
+                          "Go Textile! ist eine externe Website. Für die Inhalte der verlinkten Website übernehmen wir keine Verantwortung."
+                        )}
+                      </p>
+                    </div>
+                  </article>
                 ))}
               </div>
 
