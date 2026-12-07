@@ -126,20 +126,20 @@ const Jobs = () => {
                         href={job.pdf}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="flex items-center justify-between text-primary transition-opacity hover:opacity-75"
+                        className="cta-lace group flex w-full items-center justify-between gap-3 editorial-body-sm font-medium"
                         aria-label={t(
                           `Open apprenticeship details: ${job.title} (PDF, opens in a new tab)`,
                           `Ausbildungsbeschreibung öffnen: ${job.title} (PDF, öffnet in neuem Tab)`
                         )}
                       >
-                        <span className="inline-flex items-center gap-2 editorial-body-sm font-medium">
+                        <span className="inline-flex items-center gap-2">
                           <FileText size={17} strokeWidth={1.6} />
                           {t("View job description (PDF)", "Stellenbeschreibung ansehen (PDF)")}
                         </span>
                         <ArrowRight
                           size={18}
                           strokeWidth={1.5}
-                          className="transition-transform hover:translate-x-1"
+                          className="transition-transform group-hover:translate-x-1"
                         />
                       </a>
 
@@ -147,7 +147,7 @@ const Jobs = () => {
                         href={job.goTextileUrl}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="inline-flex w-full items-center justify-center gap-2 border border-primary bg-transparent px-5 py-3 text-center text-primary editorial-body-sm font-medium transition-colors duration-300 hover:bg-primary hover:text-background"
+                        className="inline-flex w-full items-center justify-center gap-2 border border-primary/40 bg-transparent px-5 py-3 text-center text-primary text-[13px] font-medium leading-relaxed transition-colors duration-300 hover:border-primary hover:bg-primary/5"
                         aria-label={t(
                           `View the apprenticeship profile on Go Textile for ${job.title} (opens in a new tab)`,
                           `Ausbildungsberuf auf Go Textile ansehen: ${job.title} (öffnet in neuem Tab)`
