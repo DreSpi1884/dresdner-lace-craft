@@ -7,7 +7,7 @@ import EditorialSection from "@/components/EditorialSection";
 import HistoryTimeline from "@/components/HistoryTimeline";
 import AboutAnchorNav from "@/components/AboutAnchorNav";
 import SEO from "@/components/SEO";
-import { useLang } from "@/i18n/LanguageContext";
+import { useLang, withLocalePrefix } from "@/i18n/LanguageContext";
 import { getAnchorScrollOffset } from "@/lib/scrollNav";
 import grsLogo from "@/assets/GRS_freigestellt.webp?url";
 import oekoTexLogo from "@/assets/OEKOTEXSTeP.png?url";
@@ -113,14 +113,14 @@ const About = () => {
       flushSync(() => {
         setMobileOpenId(null);
       });
-      window.history.replaceState(null, "", location.pathname);
+      window.history.replaceState(null, "", withLocalePrefix(location.pathname));
       return;
     }
 
     flushSync(() => {
       setMobileOpenId(id);
     });
-    window.history.replaceState(null, "", `#${id}`);
+    window.history.replaceState(null, "", withLocalePrefix(`${location.pathname}#${id}`));
 
       scrollMobileSectionToTop(id);
   };
