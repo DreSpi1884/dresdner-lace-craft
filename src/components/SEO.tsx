@@ -1,6 +1,6 @@
 import { Helmet } from "react-helmet-async";
 import { SITE } from "@/config/site";
-import { useLang } from "@/i18n/LanguageContext";
+import { useLang, type Lang } from "@/i18n/LanguageContext";
 
 interface SEOProps {
   title: string;
@@ -8,6 +8,7 @@ interface SEOProps {
   path: string;
   image?: string;
   noIndex?: boolean;
+  languages?: Lang[];
 }
 
 const DEFAULT_IMAGE = `${SITE.url}/og-image.jpeg`;
@@ -26,6 +27,7 @@ const SEO = ({
   path,
   image = DEFAULT_IMAGE,
   noIndex = false,
+  languages = ["en", "de", "fr"],
 }: SEOProps) => {
   const { lang } = useLang();
   const fullTitle = title.includes(SITE.name)
@@ -49,10 +51,10 @@ const SEO = ({
       ) : (
         <>
           <link rel="canonical" href={canonicalUrl} />
-          <link rel="alternate" hrefLang="en" href={localeUrl("en")} />
-          <link rel="alternate" hrefLang="de" href={localeUrl("de")} />
-          <link rel="alternate" hrefLang="fr" href={localeUrl("fr")} />
-          <link rel="alternate" hrefLang="x-default" href={localeUrl("en")} />
+          {languages.map((locale) => (
+            <link key={locale} rel="alternate" hrefLang={locale} href={localeUrl(locale)} />
+          ))}
+          <link rel="alternate" hrefLang="x-default" href={localeUrl(languages.includes("en") ? "en" : "de")} />
         </>
       )}
 
