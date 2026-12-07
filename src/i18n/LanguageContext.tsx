@@ -64,7 +64,7 @@ export const LanguageProvider = ({ children }: { children: ReactNode }) => {
       const currentPath = window.location.pathname;
       const currentPrefix = currentPath.match(/^\/(en|de|fr)(?=\/|$)/)?.[0] ?? "";
       const routePath = currentPrefix ? currentPath.slice(currentPrefix.length) || "/" : currentPath || "/";
-      const nextPath = `/${nextLang}${routePath === "/" ? "/" : routePath}`;
+      const nextPath = `/${nextLang}${routePath === "/" ? "" : routePath}`;
 
       try {
         localStorage.setItem(STORAGE_KEY, nextLang);
