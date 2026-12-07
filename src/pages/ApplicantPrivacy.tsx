@@ -1,5 +1,7 @@
 import EditorialLayout from "@/components/EditorialLayout";
 import SEO from "@/components/SEO";
+import { useLang } from "@/i18n/LanguageContext";
+import { applicantPrivacyTextFr } from "@/i18n/legal-fr";
 
 const applicantPrivacyText = `Vielen Dank für Ihr Interesse an unserer Stellenausschreibung. Der Schutz Ihrer persönlichen Daten ist uns sehr wichtig.
 
@@ -41,26 +43,41 @@ Allgemeine Datenschutzhinweise
 
 Bitte beachten Sie auch unsere allgemeinen Datenschutzhinweise für weitere Informationen im Hinblick auf die Nutzung unseres Webauftrittes.`;
 
-const ApplicantPrivacy = () => (
-  <EditorialLayout heroAtTop={true}>
-    <SEO
-      title="Datenschutzhinweise für Bewerber:innen"
-      description="Informationen zur Verarbeitung personenbezogener Daten im Rahmen einer Bewerbung bei Dresdner Spitzen."
-      path="/bewerber-datenschutz"
-    />
+const ApplicantPrivacy = () => {
+  const { t, lang } = useLang();
+  const title = t(
+    "Applicant Privacy Information",
+    "Datenschutzhinweise für Bewerber:innen",
+    "Informations sur la protection des données des candidats"
+  );
 
-    <section className="mt-20 w-full px-4 pb-8 pt-8 md:mt-24 md:px-8 md:pb-12 md:pt-12">
-      <div className="editorial-container w-full max-w-none">
-        <h1 className="editorial-heading-xl mb-6">
-          Datenschutzhinweise für Bewerber:innen
-        </h1>
+  return (
+    <EditorialLayout heroAtTop={true}>
+      <SEO
+        title={title}
+        description={t(
+          "Information about the processing of personal data when applying for a position at Dresdner Spitzen.",
+          "Informationen zur Verarbeitung personenbezogener Daten im Rahmen einer Bewerbung bei Dresdner Spitzen.",
+          "Informations sur le traitement des données personnelles dans le cadre d’une candidature chez Dresdner Spitzen."
+        )}
+        path="/bewerber-datenschutz"
+      />
 
-        <div className="editorial-body w-full whitespace-pre-line text-muted-foreground">
-          {applicantPrivacyText}
+      <section className="mt-20 w-full px-4 pb-8 pt-8 md:mt-24 md:px-8 md:pb-12 md:pt-12">
+        <div className="editorial-container w-full max-w-none">
+          <h1 className="editorial-heading-xl mb-6">{title}</h1>
+          {lang === "fr" && (
+            <p className="editorial-body-sm mb-6 text-muted-foreground">
+              Cette traduction française est fournie à titre informatif. En cas de divergence, la version allemande fait foi.
+            </p>
+          )}
+          <div className="editorial-body w-full whitespace-pre-line text-muted-foreground">
+            {t(applicantPrivacyText, applicantPrivacyText, applicantPrivacyTextFr)}
+          </div>
         </div>
-      </div>
-    </section>
-  </EditorialLayout>
-);
+      </section>
+    </EditorialLayout>
+  );
+};
 
 export default ApplicantPrivacy;
