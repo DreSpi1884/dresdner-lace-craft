@@ -1,5 +1,7 @@
 import EditorialLayout from "@/components/EditorialLayout";
 import SEO from "@/components/SEO";
+import { useLang } from "@/i18n/LanguageContext";
+import { termsTextFr } from "@/i18n/legal-fr";
 
 const termsTextDe = `Fassung vom 28.08.2009
 
@@ -140,26 +142,37 @@ Es gilt das Recht der Bundesrepublik Deutschland.
 
 Alle anderen Bedingungen behalten weiterhin ihre Wirksamkeit`;
 
-const Terms = () => (
-  <EditorialLayout heroAtTop={true}>
-    <SEO
-      title="Allgemeine Geschäftsbedingungen"
-      description="Allgemeine Geschäftsbedingungen der DreGuS GmbH & Co. KG."
-      path="/agb"
-    />
+const Terms = () => {
+  const { t, lang } = useLang();
+  const title = t("General Terms and Conditions", "Allgemeine Geschäftsbedingungen", "Conditions générales de vente");
 
-    <section className="mt-20 w-full px-4 pb-8 pt-8 md:mt-24 md:px-8 md:pb-12 md:pt-12">
-      <div className="editorial-container w-full max-w-none">
-        <h1 className="editorial-heading-xl mb-6">
-          Allgemeine Geschäftsbedingungen
-        </h1>
+  return (
+    <EditorialLayout heroAtTop={true}>
+      <SEO
+        title={title}
+        description={t(
+          "General terms and conditions of DreGuS GmbH & Co. KG.",
+          "Allgemeine Geschäftsbedingungen der DreGuS GmbH & Co. KG.",
+          "Conditions générales de vente de DreGuS GmbH & Co. KG."
+        )}
+        path="/agb"
+      />
 
-        <div className="editorial-body w-full whitespace-pre-line text-muted-foreground">
-          {termsTextDe}
+      <section className="mt-20 w-full px-4 pb-8 pt-8 md:mt-24 md:px-8 md:pb-12 md:pt-12">
+        <div className="editorial-container w-full max-w-none">
+          <h1 className="editorial-heading-xl mb-6">{title}</h1>
+          {lang === "fr" && (
+            <p className="editorial-body-sm mb-6 text-muted-foreground">
+              Cette traduction française est fournie à titre informatif. En cas de divergence, seule la version allemande fait foi.
+            </p>
+          )}
+          <div className="editorial-body w-full whitespace-pre-line text-muted-foreground">
+            {t(termsTextDe, termsTextDe, termsTextFr)}
+          </div>
         </div>
-      </div>
-    </section>
-  </EditorialLayout>
-);
+      </section>
+    </EditorialLayout>
+  );
+};
 
 export default Terms;
