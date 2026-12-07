@@ -18,16 +18,12 @@ import ScrollToTop from "./components/ScrollToTop.tsx";
 
 const queryClient = new QueryClient();
 
-const routerBasename = typeof window !== "undefined"
-  ? (window.location.pathname.match(/^\/(en|de|fr)(?=\/|$)/)?.[0] ?? "/")
-  : "/";
-
 const App = () => (
   <QueryClientProvider client={queryClient}>
     <TooltipProvider>
       <Toaster />
       <Sonner />
-      <BrowserRouter basename={routerBasename}>
+      <BrowserRouter>
         <ScrollToTop />
         <Routes>
           <Route path="/" element={<Index />} />
