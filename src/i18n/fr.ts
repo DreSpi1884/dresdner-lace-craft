@@ -30,6 +30,7 @@ export const frTranslations: Record<string, string> = {
   "Values": "Valeurs",
   "Design": "Création",
   "Dyeing & finishing": "Teinture et ennoblissement",
+  "Dyeing & Finishing": "Teinture et ennoblissement",
   
   // Homepage
   "Lace and Textile Production Since 1884": "Dentelle et production textile depuis 1884",
