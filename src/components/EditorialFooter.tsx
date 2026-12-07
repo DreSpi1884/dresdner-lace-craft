@@ -202,6 +202,18 @@ const EditorialFooter = () => {
       >
         EN
       </button>
+
+      <span className="text-background/30">|</span>
+
+      <button
+        onClick={() => setLang("fr")}
+        className={`editorial-label transition-colors ${
+          lang === "fr" ? "text-background" : "text-background/60 hover:text-background"
+        }`}
+        aria-pressed={lang === "fr"}
+      >
+        FR
+      </button>
     </div>
   </div>
 </div>
