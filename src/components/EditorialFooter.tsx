@@ -116,6 +116,18 @@ const EditorialFooter = () => {
         >
           EN
         </button>
+
+        <span className="text-background/30">|</span>
+
+        <button
+          onClick={() => setLang("fr")}
+          className={`editorial-label transition-colors ${
+            lang === "fr" ? "text-background" : "text-background/60 hover:text-background"
+          }`}
+          aria-pressed={lang === "fr"}
+        >
+          FR
+        </button>
       </div>
 
       <div className="flex items-center gap-4">
@@ -201,18 +213,6 @@ const EditorialFooter = () => {
         aria-pressed={lang === "en"}
       >
         EN
-      </button>
-
-      <span className="text-background/30">|</span>
-
-      <button
-        onClick={() => setLang("fr")}
-        className={`editorial-label transition-colors ${
-          lang === "fr" ? "text-background" : "text-background/60 hover:text-background"
-        }`}
-        aria-pressed={lang === "fr"}
-      >
-        FR
       </button>
 
       <span className="text-background/30">|</span>
