@@ -61,6 +61,7 @@ const ApplicantPrivacy = () => {
           "Informations sur le traitement des données personnelles dans le cadre d’une candidature chez Dresdner Spitzen."
         )}
         path="/bewerber-datenschutz"
+        languages={["de", "fr"]}
       />
 
       <section className="mt-20 w-full px-4 pb-8 pt-8 md:mt-24 md:px-8 md:pb-12 md:pt-12">
