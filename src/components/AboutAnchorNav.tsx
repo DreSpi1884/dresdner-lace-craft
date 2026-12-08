@@ -38,7 +38,7 @@ const AboutAnchorNav = () => {
     suppressUntilRef.current = Date.now() + 700;
     const offset = getAnchorScrollOffset(id);
     window.scrollTo({ top: top - offset, behavior });
-    window.history.replaceState(null, "", `#${id}`);
+    window.history.replaceState(null, "", `${location.pathname}#${id}`);
   };
 
   useEffect(() => {

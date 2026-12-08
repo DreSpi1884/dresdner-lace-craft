@@ -2,6 +2,7 @@ import { useState } from "react";
 import EditorialLayout from "@/components/EditorialLayout";
 import SEO from "@/components/SEO";
 import { useLang } from "@/i18n/LanguageContext";
+import { privacyTextFr } from "@/i18n/legal-fr";
 
 const privacyTextEn = `Last updated: 20 August 2026
 
@@ -62,7 +63,7 @@ You can also disable Vercel Web Analytics for future visits using the opt-out co
 
 5. Language Selection
 
-You can choose between the German and English versions of the website. The selected language is stored under the key "ds-lang" in your browser's local storage so that the website can restore your language preference on subsequent visits.
+You can choose between the German, English and French versions of the website. The selected language is stored under the key "ds-lang" in your browser's local storage so that the website can restore your language preference on subsequent visits.
 
 This information remains on your device and is not used for advertising or analytics. The legal basis is Art. 6 (1) (f) GDPR. Our legitimate interest lies in providing a user-friendly and consistent website experience.
 
@@ -188,7 +189,7 @@ Zusätzlich können Sie Vercel Web Analytics für zukünftige Besuche über die 
 
 5. Sprachauswahl
 
-Sie können zwischen der deutschen und der englischen Sprachversion wählen. Die gewählte Sprache wird unter dem Schlüssel "ds-lang" im lokalen Speicher Ihres Browsers gespeichert, damit die Website Ihre Sprachwahl bei späteren Besuchen wiederherstellen kann.
+Sie können zwischen der deutschen, englischen und französischen Sprachversion wählen. Die gewählte Sprache wird unter dem Schlüssel "ds-lang" im lokalen Speicher Ihres Browsers gespeichert, damit die Website Ihre Sprachwahl bei späteren Besuchen wiederherstellen kann.
 
 Die Information verbleibt auf Ihrem Endgerät und wird nicht für Werbung oder Analysezwecke verwendet. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO. Unser berechtigtes Interesse liegt in einer nutzerfreundlichen und einheitlichen Darstellung der Website.
 
@@ -256,12 +257,12 @@ Deutschland
 Wir können diese Datenschutzerklärung anpassen, wenn sich die Website, die eingesetzten Dienste oder die rechtlichen Anforderungen ändern. Es gilt die jeweils auf dieser Website veröffentlichte Fassung.`;
 
 const Privacy = () => {
-  const { t } = useLang();
+  const { t, lang } = useLang();
   const [analyticsDisabled, setAnalyticsDisabled] = useState(() =>
     typeof window !== "undefined" && localStorage.getItem("ds-analytics-optout") === "1"
   );
 
-  const content = t(privacyTextEn, privacyTextDe);
+  const content = t(privacyTextEn, privacyTextDe, privacyTextFr);
 
   const toggleAnalytics = () => {
     const nextValue = !analyticsDisabled;
@@ -315,6 +316,12 @@ const Privacy = () => {
                 : t("Disable analytics", "Analytics deaktivieren")}
             </button>
           </div>
+
+          {lang === "fr" && (
+            <p className="editorial-body-sm mb-6 text-muted-foreground">
+              Cette traduction française est fournie à titre informatif. En cas de divergence, la version allemande de la présente politique de confidentialité fait foi.
+            </p>
+          )}
 
           <div className="editorial-body text-muted-foreground whitespace-pre-line w-full">
             {content}

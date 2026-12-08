@@ -1,5 +1,6 @@
 import { Helmet } from "react-helmet-async";
 import { SITE } from "@/config/site";
+import { localizePath, useLang, type Lang } from "@/i18n/LanguageContext";
 
 interface SEOProps {
   title: string;
@@ -10,6 +11,7 @@ interface SEOProps {
 }
 
 const DEFAULT_IMAGE = `${SITE.url}/og-image.jpeg`;
+const LANGUAGES: Lang[] = ["en", "de", "fr"];
 
 const makeAbsoluteUrl = (value: string) => {
   if (/^https?:\/\//i.test(value)) {
@@ -26,11 +28,13 @@ const SEO = ({
   image = DEFAULT_IMAGE,
   noIndex = false,
 }: SEOProps) => {
+  const { lang } = useLang();
   const fullTitle = title.includes(SITE.name)
     ? title
     : `${title} | ${SITE.name}`;
 
-  const canonicalUrl = makeAbsoluteUrl(path);
+  const localizedCanonicalPath = localizePath(path, lang);
+  const canonicalUrl = makeAbsoluteUrl(localizedCanonicalPath);
   const imageUrl = makeAbsoluteUrl(image);
 
   return (
@@ -41,13 +45,35 @@ const SEO = ({
       {noIndex ? (
         <meta name="robots" content="noindex, nofollow" />
       ) : (
-        <link rel="canonical" href={canonicalUrl} />
+        <>
+          <link rel="canonical" href={canonicalUrl} />
+          {LANGUAGES.map((language) => (
+            <link
+              key={language}
+              rel="alternate"
+              hrefLang={language}
+              href={makeAbsoluteUrl(localizePath(path, language))}
+            />
+          ))}
+          <link
+            rel="alternate"
+            hrefLang="x-default"
+            href={makeAbsoluteUrl(localizePath(path, "en"))}
+          />
+        </>
       )}
 
       <meta property="og:title" content={fullTitle} />
       <meta property="og:description" content={description} />
       <meta property="og:type" content="website" />
       <meta property="og:url" content={canonicalUrl} />
+      <meta
+        property="og:locale"
+        content={lang === "fr" ? "fr_FR" : lang === "de" ? "de_DE" : "en_US"}
+      />
+      <meta property="og:locale:alternate" content="en_US" />
+      <meta property="og:locale:alternate" content="de_DE" />
+      <meta property="og:locale:alternate" content="fr_FR" />
       <meta property="og:image" content={imageUrl} />
       <meta property="og:image:alt" content={SITE.name} />
       <meta property="og:site_name" content={SITE.name} />

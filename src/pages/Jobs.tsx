@@ -129,7 +129,8 @@ const Jobs = () => {
                         className="cta-lace group flex w-full items-center justify-between gap-3 editorial-body-sm font-medium"
                         aria-label={t(
                           `Open apprenticeship details: ${job.title} (PDF, opens in a new tab)`,
-                          `Ausbildungsbeschreibung öffnen: ${job.title} (PDF, öffnet in neuem Tab)`
+                          `Ausbildungsbeschreibung öffnen: ${job.title} (PDF, öffnet in neuem Tab)`,
+                          `Ouvrir la description du poste : ${job.title} (PDF, s’ouvre dans un nouvel onglet)`
                         )}
                       >
                         <span className="inline-flex items-center gap-2">
@@ -150,7 +151,8 @@ const Jobs = () => {
                         className="inline-flex w-full items-center justify-center gap-2 border border-primary/40 bg-transparent px-5 py-3 text-center text-primary text-[13px] font-medium leading-relaxed transition-colors duration-300 hover:border-primary hover:bg-primary/5"
                         aria-label={t(
                           `View the apprenticeship profile on Go Textile for ${job.title} (opens in a new tab)`,
-                          `Ausbildungsberuf auf Go Textile ansehen: ${job.title} (öffnet in neuem Tab)`
+                          `Ausbildungsberuf auf Go Textile ansehen: ${job.title} (öffnet in neuem Tab)`,
+                          `Consulter la fiche métier sur Go Textile pour ${job.title} (s’ouvre dans un nouvel onglet)`
                         )}
                       >
                         {t("View apprenticeship profile on Go Textile!", "Ausbildungsberuf auf Go Textile! ansehen")}

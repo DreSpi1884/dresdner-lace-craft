@@ -310,7 +310,7 @@ const openMobileSection = (id: string) => {
     setMobileOpenId(id);
   });
 
-  window.history.replaceState(null, "", `#${id}`);
+  window.history.replaceState(null, "", `${location.pathname}#${id}`);
 
   // Zwei Frames warten, bis das Layout final steht (z.B. wenn eine andere
   // Section gleichzeitig zuklappt), dann NUR EINMAL scrollen - kein

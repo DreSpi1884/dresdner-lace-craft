@@ -120,7 +120,7 @@ const About = () => {
     flushSync(() => {
       setMobileOpenId(id);
     });
-    window.history.replaceState(null, "", `#${id}`);
+    window.history.replaceState(null, "", `${location.pathname}#${id}`);
 
       scrollMobileSectionToTop(id);
   };

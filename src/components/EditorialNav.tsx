@@ -16,6 +16,7 @@ import { getAnchorScrollOffset, getAnchorTargetElement } from "@/lib/scrollNav";
 const languages: { code: Lang; label: string }[] = [
   { code: "en", label: "EN" },
   { code: "de", label: "DE" },
+  { code: "fr", label: "FR" },
 ];
 
 const clamp = (value: number, min: number, max: number) =>
