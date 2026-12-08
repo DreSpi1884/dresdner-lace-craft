@@ -1,4 +1,4 @@
-import { useLocation } from "react-router-dom";
+import { Link, useLocation } from "react-router-dom";
 import { useEffect } from "react";
 import SEO from "@/components/SEO";
 import { useLang } from "@/i18n/LanguageContext";
@@ -24,9 +24,9 @@ const NotFound = () => {
         <p className="mb-4 text-xl text-muted-foreground">
           {t("Oops! Page not found", "Ups! Seite nicht gefunden")}
         </p>
-        <a href="/" className="text-primary underline hover:text-primary/90">
+        <Link to="/" className="text-primary underline hover:text-primary/90">
           {t("Return to Home", "Zurück zur Startseite")}
-        </a>
+        </Link>
       </div>
     </div>
   );
