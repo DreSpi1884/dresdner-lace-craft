@@ -3,84 +3,145 @@
   "trailingSlash": false,
   "redirects": [
     {
+      "source": "/",
+      "destination": "/en",
+      "permanent": true
+    },
+    {
+      "source": "/services",
+      "destination": "/en/services",
+      "permanent": true
+    },
+    {
+      "source": "/about",
+      "destination": "/en/about",
+      "permanent": true
+    },
+    {
+      "source": "/contact",
+      "destination": "/en/contact",
+      "permanent": true
+    },
+    {
+      "source": "/jobs",
+      "destination": "/en/jobs",
+      "permanent": true
+    },
+    {
+      "source": "/imprint",
+      "destination": "/en/imprint",
+      "permanent": true
+    },
+    {
+      "source": "/privacy",
+      "destination": "/en/privacy",
+      "permanent": true
+    },
+    {
+      "source": "/agb",
+      "destination": "/en/agb",
+      "permanent": true
+    },
+    {
+      "source": "/bewerber-datenschutz",
+      "destination": "/en/bewerber-datenschutz",
+      "permanent": true
+    },
+    {
       "source": "/index.php/de/",
-      "destination": "/",
+      "destination": "/de",
       "permanent": true
     },
     {
       "source": "/index.php/de",
-      "destination": "/",
+      "destination": "/de",
       "permanent": true
     },
     {
       "source": "/index.php/en/",
-      "destination": "/",
+      "destination": "/en",
       "permanent": true
     },
     {
       "source": "/index.php/en",
-      "destination": "/",
+      "destination": "/en",
       "permanent": true
     },
     {
       "source": "/index.php/de/unsere-spitze",
-      "destination": "/services",
+      "destination": "/de/services",
       "permanent": true
     },
     {
       "source": "/index.php/en/our-lace",
-      "destination": "/services",
+      "destination": "/en/services",
       "permanent": true
     },
     {
       "source": "/index.php/de/unternehmen",
-      "destination": "/about",
+      "destination": "/de/about",
       "permanent": true
     },
     {
       "source": "/index.php/en/company",
-      "destination": "/about",
+      "destination": "/en/about",
       "permanent": true
     },
     {
       "source": "/index.php/de/kontakt",
-      "destination": "/contact",
+      "destination": "/de/contact",
       "permanent": true
     },
     {
       "source": "/index.php/en/contact",
-      "destination": "/contact",
+      "destination": "/en/contact",
       "permanent": true
     },
     {
       "source": "/index.php/de/karriere",
-      "destination": "/jobs",
+      "destination": "/de/jobs",
       "permanent": true
     },
     {
       "source": "/index.php/en/career",
-      "destination": "/jobs",
+      "destination": "/en/jobs",
       "permanent": true
     },
     {
       "source": "/index.php/de/:path*",
-      "destination": "/",
+      "destination": "/de",
       "permanent": true
     },
     {
       "source": "/index.php/en/:path*",
-      "destination": "/",
+      "destination": "/en",
       "permanent": true
     }
   ],
   "rewrites": [
-    { "source": "/about", "destination": "/index.html" },
-    { "source": "/services", "destination": "/index.html" },
-    { "source": "/jobs", "destination": "/index.html" },
-    { "source": "/contact", "destination": "/index.html" },
-    { "source": "/imprint", "destination": "/index.html" },
-    { "source": "/privacy", "destination": "/index.html" },
-    { "source": "/agb", "destination": "/index.html" },
-    { "source": "/bewerber-datenschutz", "destination": "/index.html" }
+    {
+      "source": "/en",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/en/:path*",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/de",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/de/:path*",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/fr",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/fr/:path*",
+      "destination": "/index.html"
+    }
   ]
 }
