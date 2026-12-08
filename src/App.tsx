@@ -15,6 +15,7 @@ import Privacy from "./pages/Privacy.tsx";
 import Terms from "./pages/Terms.tsx";
 import ApplicantPrivacy from "./pages/ApplicantPrivacy.tsx";
 import ScrollToTop from "./components/ScrollToTop.tsx";
+import { getLocaleBasePath } from "./i18n/LanguageContext.tsx";
 
 const queryClient = new QueryClient();
 
@@ -23,7 +24,7 @@ const App = () => (
     <TooltipProvider>
       <Toaster />
       <Sonner />
-      <BrowserRouter>
+      <BrowserRouter basename={getLocaleBasePath()}>
         <ScrollToTop />
         <Routes>
           <Route path="/" element={<Index />} />
@@ -36,9 +37,8 @@ const App = () => (
           <Route path="/agb" element={<Terms />} />
           <Route path="/bewerber-datenschutz" element={<ApplicantPrivacy />} />
 
-          {/* Legacy URLs from the previous website. These client-side fallbacks
-              prevent old search-engine results from ever landing on the 404 page,
-              even if an edge redirect is bypassed or cached. */}
+          {/* Legacy routes are also redirected at the Vercel edge. These client-side
+              fallbacks remain useful when running the application outside Vercel. */}
           <Route path="/index.php/de" element={<Navigate to="/" replace />} />
           <Route path="/index.php/de/" element={<Navigate to="/" replace />} />
           <Route path="/index.php/en" element={<Navigate to="/" replace />} />
