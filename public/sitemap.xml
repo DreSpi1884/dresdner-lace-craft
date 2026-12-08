@@ -1,30 +1,113 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://www.dresdnerspitzen.de/</loc>
-  </url>
-  <url>
-    <loc>https://www.dresdnerspitzen.de/services</loc>
-  </url>
-  <url>
-    <loc>https://www.dresdnerspitzen.de/about</loc>
-  </url>
-  <url>
-    <loc>https://www.dresdnerspitzen.de/contact</loc>
-  </url>
-  <url>
-    <loc>https://www.dresdnerspitzen.de/jobs</loc>
-  </url>
-  <url>
-    <loc>https://www.dresdnerspitzen.de/imprint</loc>
-  </url>
-  <url>
-    <loc>https://www.dresdnerspitzen.de/privacy</loc>
-  </url>
-  <url>
-    <loc>https://www.dresdnerspitzen.de/agb</loc>
-  </url>
-  <url>
-    <loc>https://www.dresdnerspitzen.de/bewerber-datenschutz</loc>
+    <loc>https://www.dresdnerspitzen.de/en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.dresdnerspitzen.de/en" />\n    <xhtml:link rel="alternate" hreflang="de" href="https://www.dresdnerspitzen.de/de" />\n    <xhtml:link rel="alternate" hreflang="fr" href="https://www.dresdnerspitzen.de/fr" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.dresdnerspitzen.de/en" />
+  </url>\n  <url>
+    <loc>https://www.dresdnerspitzen.de/de</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.dresdnerspitzen.de/en" />\n    <xhtml:link rel="alternate" hreflang="de" href="https://www.dresdnerspitzen.de/de" />\n    <xhtml:link rel="alternate" hreflang="fr" href="https://www.dresdnerspitzen.de/fr" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.dresdnerspitzen.de/en" />
+  </url>\n  <url>
+    <loc>https://www.dresdnerspitzen.de/fr</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.dresdnerspitzen.de/en" />\n    <xhtml:link rel="alternate" hreflang="de" href="https://www.dresdnerspitzen.de/de" />\n    <xhtml:link rel="alternate" hreflang="fr" href="https://www.dresdnerspitzen.de/fr" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.dresdnerspitzen.de/en" />
+  </url>\n  <url>
+    <loc>https://www.dresdnerspitzen.de/en/services</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.dresdnerspitzen.de/en/services" />\n    <xhtml:link rel="alternate" hreflang="de" href="https://www.dresdnerspitzen.de/de/services" />\n    <xhtml:link rel="alternate" hreflang="fr" href="https://www.dresdnerspitzen.de/fr/services" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.dresdnerspitzen.de/en/services" />
+  </url>\n  <url>
+    <loc>https://www.dresdnerspitzen.de/de/services</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.dresdnerspitzen.de/en/services" />\n    <xhtml:link rel="alternate" hreflang="de" href="https://www.dresdnerspitzen.de/de/services" />\n    <xhtml:link rel="alternate" hreflang="fr" href="https://www.dresdnerspitzen.de/fr/services" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.dresdnerspitzen.de/en/services" />
+  </url>\n  <url>
+    <loc>https://www.dresdnerspitzen.de/fr/services</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.dresdnerspitzen.de/en/services" />\n    <xhtml:link rel="alternate" hreflang="de" href="https://www.dresdnerspitzen.de/de/services" />\n    <xhtml:link rel="alternate" hreflang="fr" href="https://www.dresdnerspitzen.de/fr/services" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.dresdnerspitzen.de/en/services" />
+  </url>\n  <url>
+    <loc>https://www.dresdnerspitzen.de/en/about</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.dresdnerspitzen.de/en/about" />\n    <xhtml:link rel="alternate" hreflang="de" href="https://www.dresdnerspitzen.de/de/about" />\n    <xhtml:link rel="alternate" hreflang="fr" href="https://www.dresdnerspitzen.de/fr/about" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.dresdnerspitzen.de/en/about" />
+  </url>\n  <url>
+    <loc>https://www.dresdnerspitzen.de/de/about</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.dresdnerspitzen.de/en/about" />\n    <xhtml:link rel="alternate" hreflang="de" href="https://www.dresdnerspitzen.de/de/about" />\n    <xhtml:link rel="alternate" hreflang="fr" href="https://www.dresdnerspitzen.de/fr/about" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.dresdnerspitzen.de/en/about" />
+  </url>\n  <url>
+    <loc>https://www.dresdnerspitzen.de/fr/about</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.dresdnerspitzen.de/en/about" />\n    <xhtml:link rel="alternate" hreflang="de" href="https://www.dresdnerspitzen.de/de/about" />\n    <xhtml:link rel="alternate" hreflang="fr" href="https://www.dresdnerspitzen.de/fr/about" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.dresdnerspitzen.de/en/about" />
+  </url>\n  <url>
+    <loc>https://www.dresdnerspitzen.de/en/contact</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.dresdnerspitzen.de/en/contact" />\n    <xhtml:link rel="alternate" hreflang="de" href="https://www.dresdnerspitzen.de/de/contact" />\n    <xhtml:link rel="alternate" hreflang="fr" href="https://www.dresdnerspitzen.de/fr/contact" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.dresdnerspitzen.de/en/contact" />
+  </url>\n  <url>
+    <loc>https://www.dresdnerspitzen.de/de/contact</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.dresdnerspitzen.de/en/contact" />\n    <xhtml:link rel="alternate" hreflang="de" href="https://www.dresdnerspitzen.de/de/contact" />\n    <xhtml:link rel="alternate" hreflang="fr" href="https://www.dresdnerspitzen.de/fr/contact" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.dresdnerspitzen.de/en/contact" />
+  </url>\n  <url>
+    <loc>https://www.dresdnerspitzen.de/fr/contact</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.dresdnerspitzen.de/en/contact" />\n    <xhtml:link rel="alternate" hreflang="de" href="https://www.dresdnerspitzen.de/de/contact" />\n    <xhtml:link rel="alternate" hreflang="fr" href="https://www.dresdnerspitzen.de/fr/contact" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.dresdnerspitzen.de/en/contact" />
+  </url>\n  <url>
+    <loc>https://www.dresdnerspitzen.de/en/jobs</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.dresdnerspitzen.de/en/jobs" />\n    <xhtml:link rel="alternate" hreflang="de" href="https://www.dresdnerspitzen.de/de/jobs" />\n    <xhtml:link rel="alternate" hreflang="fr" href="https://www.dresdnerspitzen.de/fr/jobs" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.dresdnerspitzen.de/en/jobs" />
+  </url>\n  <url>
+    <loc>https://www.dresdnerspitzen.de/de/jobs</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.dresdnerspitzen.de/en/jobs" />\n    <xhtml:link rel="alternate" hreflang="de" href="https://www.dresdnerspitzen.de/de/jobs" />\n    <xhtml:link rel="alternate" hreflang="fr" href="https://www.dresdnerspitzen.de/fr/jobs" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.dresdnerspitzen.de/en/jobs" />
+  </url>\n  <url>
+    <loc>https://www.dresdnerspitzen.de/fr/jobs</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.dresdnerspitzen.de/en/jobs" />\n    <xhtml:link rel="alternate" hreflang="de" href="https://www.dresdnerspitzen.de/de/jobs" />\n    <xhtml:link rel="alternate" hreflang="fr" href="https://www.dresdnerspitzen.de/fr/jobs" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.dresdnerspitzen.de/en/jobs" />
+  </url>\n  <url>
+    <loc>https://www.dresdnerspitzen.de/en/imprint</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.dresdnerspitzen.de/en/imprint" />\n    <xhtml:link rel="alternate" hreflang="de" href="https://www.dresdnerspitzen.de/de/imprint" />\n    <xhtml:link rel="alternate" hreflang="fr" href="https://www.dresdnerspitzen.de/fr/imprint" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.dresdnerspitzen.de/en/imprint" />
+  </url>\n  <url>
+    <loc>https://www.dresdnerspitzen.de/de/imprint</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.dresdnerspitzen.de/en/imprint" />\n    <xhtml:link rel="alternate" hreflang="de" href="https://www.dresdnerspitzen.de/de/imprint" />\n    <xhtml:link rel="alternate" hreflang="fr" href="https://www.dresdnerspitzen.de/fr/imprint" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.dresdnerspitzen.de/en/imprint" />
+  </url>\n  <url>
+    <loc>https://www.dresdnerspitzen.de/fr/imprint</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.dresdnerspitzen.de/en/imprint" />\n    <xhtml:link rel="alternate" hreflang="de" href="https://www.dresdnerspitzen.de/de/imprint" />\n    <xhtml:link rel="alternate" hreflang="fr" href="https://www.dresdnerspitzen.de/fr/imprint" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.dresdnerspitzen.de/en/imprint" />
+  </url>\n  <url>
+    <loc>https://www.dresdnerspitzen.de/en/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.dresdnerspitzen.de/en/privacy" />\n    <xhtml:link rel="alternate" hreflang="de" href="https://www.dresdnerspitzen.de/de/privacy" />\n    <xhtml:link rel="alternate" hreflang="fr" href="https://www.dresdnerspitzen.de/fr/privacy" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.dresdnerspitzen.de/en/privacy" />
+  </url>\n  <url>
+    <loc>https://www.dresdnerspitzen.de/de/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.dresdnerspitzen.de/en/privacy" />\n    <xhtml:link rel="alternate" hreflang="de" href="https://www.dresdnerspitzen.de/de/privacy" />\n    <xhtml:link rel="alternate" hreflang="fr" href="https://www.dresdnerspitzen.de/fr/privacy" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.dresdnerspitzen.de/en/privacy" />
+  </url>\n  <url>
+    <loc>https://www.dresdnerspitzen.de/fr/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.dresdnerspitzen.de/en/privacy" />\n    <xhtml:link rel="alternate" hreflang="de" href="https://www.dresdnerspitzen.de/de/privacy" />\n    <xhtml:link rel="alternate" hreflang="fr" href="https://www.dresdnerspitzen.de/fr/privacy" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.dresdnerspitzen.de/en/privacy" />
+  </url>\n  <url>
+    <loc>https://www.dresdnerspitzen.de/en/agb</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.dresdnerspitzen.de/en/agb" />\n    <xhtml:link rel="alternate" hreflang="de" href="https://www.dresdnerspitzen.de/de/agb" />\n    <xhtml:link rel="alternate" hreflang="fr" href="https://www.dresdnerspitzen.de/fr/agb" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.dresdnerspitzen.de/en/agb" />
+  </url>\n  <url>
+    <loc>https://www.dresdnerspitzen.de/de/agb</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.dresdnerspitzen.de/en/agb" />\n    <xhtml:link rel="alternate" hreflang="de" href="https://www.dresdnerspitzen.de/de/agb" />\n    <xhtml:link rel="alternate" hreflang="fr" href="https://www.dresdnerspitzen.de/fr/agb" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.dresdnerspitzen.de/en/agb" />
+  </url>\n  <url>
+    <loc>https://www.dresdnerspitzen.de/fr/agb</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.dresdnerspitzen.de/en/agb" />\n    <xhtml:link rel="alternate" hreflang="de" href="https://www.dresdnerspitzen.de/de/agb" />\n    <xhtml:link rel="alternate" hreflang="fr" href="https://www.dresdnerspitzen.de/fr/agb" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.dresdnerspitzen.de/en/agb" />
+  </url>\n  <url>
+    <loc>https://www.dresdnerspitzen.de/en/bewerber-datenschutz</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.dresdnerspitzen.de/en/bewerber-datenschutz" />\n    <xhtml:link rel="alternate" hreflang="de" href="https://www.dresdnerspitzen.de/de/bewerber-datenschutz" />\n    <xhtml:link rel="alternate" hreflang="fr" href="https://www.dresdnerspitzen.de/fr/bewerber-datenschutz" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.dresdnerspitzen.de/en/bewerber-datenschutz" />
+  </url>\n  <url>
+    <loc>https://www.dresdnerspitzen.de/de/bewerber-datenschutz</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.dresdnerspitzen.de/en/bewerber-datenschutz" />\n    <xhtml:link rel="alternate" hreflang="de" href="https://www.dresdnerspitzen.de/de/bewerber-datenschutz" />\n    <xhtml:link rel="alternate" hreflang="fr" href="https://www.dresdnerspitzen.de/fr/bewerber-datenschutz" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.dresdnerspitzen.de/en/bewerber-datenschutz" />
+  </url>\n  <url>
+    <loc>https://www.dresdnerspitzen.de/fr/bewerber-datenschutz</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.dresdnerspitzen.de/en/bewerber-datenschutz" />\n    <xhtml:link rel="alternate" hreflang="de" href="https://www.dresdnerspitzen.de/de/bewerber-datenschutz" />\n    <xhtml:link rel="alternate" hreflang="fr" href="https://www.dresdnerspitzen.de/fr/bewerber-datenschutz" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.dresdnerspitzen.de/en/bewerber-datenschutz" />
   </url>
 </urlset>
